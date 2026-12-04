@@ -142,3 +142,6 @@ ContentSummarizer AI is designed to make reading and understanding lengthy infor
 **Category:** Artificial Intelligence / Web Application  
 **AI Model Provider:** Google Gemini  
 **Database and Authentication:** Supabase
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/ace8fe22-72c6-4c2c-b057-f6cf42b23984" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/1e6b1e33-6c99-4711-98a7-ced4627a3e7e" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/f6295c1e-7da4-44b5-b5c2-8de5fa9a6b0f" />
